@@ -3,7 +3,7 @@
 A suite of .NET libraries for abstracting and simplifying storage operations, with comprehensive support for Microsoft Azure Blob Storage.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![.NET](https://img.shields.io/badge/.NET-8%20%7C%209%20%7C%2010-512BD4)](https://dotnet.microsoft.com/)
+[![.NET](https://img.shields.io/badge/.NET-8%20%7C%209%20%7C%2010%20%7C%2011-512BD4)](https://dotnet.microsoft.com/)
 
 ## Table of Contents
 
@@ -56,7 +56,7 @@ Azure Blob Storage implementation:
 ✅ **Batch Operations** - Upload multiple files in parallel with `Task.WhenAll`
 ✅ **Direct Stream Uploads** - Upload streams directly to specific blob paths
 ✅ **Comprehensive Documentation** - Full XML documentation for IntelliSense
-✅ **Multi-Targeting** - Supports .NET 8, 9, and 10
+✅ **Multi-Targeting** - Supports .NET 8, 9, 10, and 11
 
 ## Installation
 
@@ -215,6 +215,7 @@ var signedToken = Security.GetAccountSignedToken(
 - .NET 8.0
 - .NET 9.0
 - .NET 10.0
+- .NET 11.0
 
 All libraries use C# 12 features and enable nullable reference types for improved null safety.
 
@@ -224,7 +225,7 @@ This solution uses the modern `.slnx` (XML-based) solution format.
 
 ### Prerequisites
 
-- .NET 10 SDK or later
+- .NET 11 SDK or later (the packages can be consumed from any of .NET 8–11)
 - Visual Studio 2022 17.0+ or Visual Studio Code with C# extension
 
 ### Build Commands

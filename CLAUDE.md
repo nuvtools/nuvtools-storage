@@ -131,8 +131,10 @@ Each package has its own manually-run publish workflow (`storage-publish.yml`, `
 
 ## Multi-Targeting
 
-Both main projects target **net8**, **net9**, and **net10.0** (note the `.0` suffix for .NET 10).
-Tests target only **net10.0**.
+Both main projects target **net8.0**, **net9.0**, **net10.0** and **net11.0**.
+Tests target **net10.0** and **net11.0**.
+
+Building requires the .NET 11 SDK.
 
 When adding new language features, ensure compatibility with C# 12 (available in .NET 8+).
 
